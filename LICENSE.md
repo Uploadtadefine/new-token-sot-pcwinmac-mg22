@@ -1,4 +1,4 @@
-# 
+# VIP new token sniper bot scripts para Mac OS | Avançado new token sniper bot scripts para PC Windows. Com execução de pacotes e auditorias de segurança — otimizado para máximo desempeño en cada plataforma.
 
 
 
